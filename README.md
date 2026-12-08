@@ -41,11 +41,11 @@ files, streams, and posts.
 
 | Version | PHP Version    | Laravel Version |
 |---------|----------------|-----------------|
-| v14.x   | 8.5            | 13              |
+| v14.x   | ^8.5 (8.5, 8.6 and later) | 13 |
 | v13.x   | 8.4.* \| 8.5.* | ^13.*           |
 | v12.0.0 | ^8.2 - ^8.4    | ^12.*           |
 
-The current release, v14.x, supports PHP 8.5 and Laravel 13 only. Applications on PHP 8.4 stay on v13.x.
+The current release, v14.x, supports PHP 8.5 and later (8.6 included) with Laravel 13 only. Applications on PHP 8.4 stay on v13.x.
 
 ### Upgrading to v14
 
