@@ -39,11 +39,18 @@ files, streams, and posts.
 
 ## 🛠 Requirements
 
-| Version | PHP Version | Laravel Version |
-|---------|-------------|-----------------|
-| v14.x   | 8.5.*       | ^13.*           |
-| v13.x   | 8.4.* \| 8.5.* | ^13.*      |
-| v12.0.0 | ^8.2 - ^8.4 | ^12.*           |
+| Version | PHP Version    | Laravel Version |
+|---------|----------------|-----------------|
+| v14.x   | 8.5            | 13              |
+| v13.x   | 8.4.* \| 8.5.* | ^13.*           |
+| v12.0.0 | ^8.2 - ^8.4    | ^12.*           |
+
+The current release, v14.x, supports PHP 8.5 and Laravel 13 only. Applications on PHP 8.4 stay on v13.x.
+
+### Upgrading to v14
+
+Only the requirements changed: v14 needs PHP 8.5 and Laravel 13. The public API is the same as in v13,
+so no code changes are needed once your application runs on PHP 8.5.
 
 ## Installation
 
