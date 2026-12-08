@@ -41,6 +41,8 @@ files, streams, and posts.
 
 | Version | PHP Version | Laravel Version |
 |---------|-------------|-----------------|
+| v14.x   | 8.5.*       | ^13.*           |
+| v13.x   | 8.4.* \| 8.5.* | ^13.*      |
 | v12.0.0 | ^8.2 - ^8.4 | ^12.*           |
 
 ## Installation
